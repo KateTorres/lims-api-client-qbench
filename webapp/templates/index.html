@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LIMS → ERP Sync Demo</title>
+    <style>
+        body { font-family: Arial; margin: 30px; }
+        input[type="number"] { width: 120px; padding: 3px; }
+        button { padding: 6px 12px; }
+        pre { background: #f0f0f0; padding: 10px; border-radius: 6px; }
+    </style>
+</head>
+<body>
+
+<h1>LIMS → ERP Sync UI</h1>
+
+<form method="POST">
+    <label>Sample ID:</label>
+    <input type="number" name="sample_id" min="1" max="100" required>
+    <button type="submit">Run Sync with SAP ERP</button>
+</form>
+
+{% if result %}
+    <h2>LIMS Sample</h2>
+    <pre>{{ result.sample | tojson(indent=2) }}</pre>
+
+    <h2>ERP Record</h2>
+    <pre>{{ result.erp_record | tojson(indent=2) }}</pre>
+{% endif %}
+
+</body>
+</html>

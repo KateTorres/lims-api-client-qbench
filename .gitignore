@@ -1,0 +1,74 @@
+# -----------------------
+# Python cache files
+# -----------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# -----------------------
+# Virtual environments
+# -----------------------
+venv/
+.env/
+.venv/
+
+# -----------------------
+# Logs
+# -----------------------
+logs/
+*.log
+
+# -----------------------
+# Environment files / secrets
+# -----------------------
+.env
+*.env
+
+# -----------------------
+# OS files
+# -----------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------
+# VS Code settings
+# -----------------------
+.vscode/
+.history/
+
+# -----------------------
+# Byte-compiled / packaged files
+# -----------------------
+*.egg-info/
+*.egg
+dist/
+build/
+
+# -----------------------
+# Flask / webapp temporary
+# -----------------------
+webapp/__pycache__/
+webapp/*.pyc
+webapp/.pytest_cache/
+
+# -----------------------
+# Jupyter / notebooks (not used yet, but safe to exclude)
+# -----------------------
+.ipynb_checkpoints/
+
+# -----------------------
+# Local testing artifacts
+# -----------------------
+*.sqlite3
+*.db
+
+# -----------------------
+# Coverage reports / testing temp files
+# -----------------------
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+.mypy_cache/
